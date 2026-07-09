@@ -1,15 +1,10 @@
-# Hi, I'm Rijin. 👋
+# Hi, I'm Rijin Johnson 
 
-I spend my time building full-stack apps and experimenting with AI. When I'm not coding, I'm likely editing videos or following football.
-
-### 🔭 Currently
-* **Studying:** BCA at St. Berchmans College.
-* **Building:** Full-stack applications at IIIT Kottayam.
-* **Focusing on:** Object detection (YOLO, D-FINE, DETR) and efficient workflows.
+I am a final-year BCA student focused on building scalable full-stack applications.
 
 ---
 
-### 🛠 Tech Stack
+###  Tech Stack
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
@@ -18,15 +13,16 @@ I spend my time building full-stack apps and experimenting with AI. When I'm not
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
-### 🔬 Research & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" />
-  <img src="https://img.shields.io/badge/Adobe_After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" />
-  <img src="https://img.shields.io/badge/DaVinci_Resolve-FF4500?style=for-the-badge&logo=davinciresolve&logoColor=white" />
-</p>
+###  Experience
+- **IIIT Kottayam:** Completed a 240-hour technical internship focusing on object detection implementation and computer vision.
+- **Project Highlight:** Developed a **Hostel Management System** using the MERN stack to automate student records, room allocations, and maintenance tracking.
 
 ---
 
-### 📈 GitHub Stats
-![Rijin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rijinpunthala007-dot&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rijinpunthala007-dot&layout=compact&theme=radical)
+###  Connect with Me
+
+* [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rijinpunthala007@gmail.com)
+* [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rijin-johnson-664980317)
+* [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rij.inn._)
+
+*Feel free to reach out for collaborations or project discussions!*
