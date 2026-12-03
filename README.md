@@ -1,1 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:38bdf8&height=210&section=header&text=Rijin%20Johnson&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20%26%20Computer%20Vision&descAlignY=60&descSize=18" width="100%" />
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&height=50&lines=Full-Stack+Developer;Python+%26+MERN;Building+SkillSwap;Exploring+Computer+Vision" alt="Typing Effect" />
+</div>
